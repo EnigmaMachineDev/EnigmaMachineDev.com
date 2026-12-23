@@ -8,7 +8,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-The **EnigmaMachineDev** landing site — one public page per project in the workspace, plus the privacy policies the Play Store listings link to. Vanilla HTML/CSS/JS, no build step, no framework, no dependencies. It is the only repo here whose job is to *describe* the others, so it goes stale whenever an app ships and nobody updates it.
+The **Enigma Machine Studio** landing site — one public page per project in the workspace, plus the privacy policies the Play Store listings link to. Vanilla HTML/CSS/JS, no build step, no framework, no dependencies. It is the only repo here whose job is to *describe* the others, so it goes stale whenever an app ships and nobody updates it.
 
 ## Commands
 
